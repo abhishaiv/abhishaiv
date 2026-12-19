@@ -51,14 +51,16 @@ const house = pixels(0,0,`
   .vvvwwwvvv
   .vvvwwwvvv
 `,color) + '<path class="door" fill="var(--trail)" d="M4 7h3v4H4z"/>'
-const heart = 'M1 1H4V2H5V1H8V2H9V5H8V6H7V7H6V8H5V9H4V8H3V7H2V6H1V5H0V2H1Z'
+const star = 'M6 0h1v1h1v2h1v1h4v1h-1v1h-1v1h-1v2h1v3h-1v-1H8v-1H7V9H6v1H5v1H3v1H2V9h1V7H2V6H1V5H0V4h4V3h1V1h1Z'
 
-function hearts() {
-  return Array.from({length:5}, (_,i) => group(i*12,0,1,
-    `<g class="heart" style="--lag:${i*.09}s">
-       <path ${i===4?'class="last"':''} fill="var(--pink)" d="${heart}"/>
-       <path fill="white" opacity=".65" d="M1 2h2v1H1z"/>
-    </g>`)).join('')
+function motivationStars(mobile) {
+  // Position every star on the same centerline and use a whole-pixel stride.
+  const stride = mobile ? 38 : 26
+  const scale = mobile ? 2.25 : 1.5
+  const center = mobile ? -7.5 : -6
+  return Array.from({length:5}, (_,i) => group(i*stride,center - 6*scale,scale,
+    `<path class="star${i===4?' last':''}" fill="var(--gold)" d="${star}"/>
+     <path fill="white" opacity=".65" d="M5 3h1v2H5zM3 5h2v1H3z"/>`)).join('')
 }
 
 // The trail advances to the house when the reply arrives.
@@ -78,13 +80,13 @@ function identity(mobile) {
   const stats = [
     ['BUILDING','<text class="value">Saaya</text>'],
     ['MOOD','<text class="value hello">Cheerful</text><text class="value watch">On watch</text><text class="value safe">Relieved</text>'],
-    ['LOVE',group(0,mobile?-23:-17,mobile?2.8:2,hearts())]
+    ['MOTIVATION',motivationStars(mobile)]
   ]
   const pad = mobile ? 30 : 0
   const width = mobile ? 460 : 266
   const rows = stats.map(([label,content],i)=>
     group(0,(mobile?155:129)+i*(mobile?40:31),1,
-      `<text class="label" y="-1">${label}</text>` + group(mobile?191:106,0,1,content))).join('')
+      `<text class="label" y="-1">${label}</text>` + group(mobile?191:116,0,1,content))).join('')
   return group(pad,0,1,`
     ${group(mobile?308:0,mobile?33:2,mobile?2:1.5,gamepad)}
     <text x="${mobile?352:36}" y="${mobile?48:13}" class="label">PLAYER 01</text>
@@ -123,7 +125,7 @@ const dialogue = `
     <g transform="translate(275 138)">
       <path stroke="#281641" stroke-width="4" fill="#662fa2" d="M10 0H166V5H172V10H177V37H183V43H190V48H166V53H10V48H5V43H0V10H5V5H10Z"/>
       <text x="15" y="36" class="incoming">home safe!</text>
-      ${group(142,14,2.5,`<path fill="#ffa2c4" d="${heart}"/>`)}
+      ${group(140,14,2,`<path fill="#ffda65" d="${star}"/>`)}
     </g>
   </g>`
 
@@ -140,9 +142,9 @@ const screen = `
     ${group(21,45,3.5,saaya)}
     <path class="wave-mark" fill="#fff4b7" d="M175 88h5v-5h5v5h-5v5h-5zM184 100h10v4h-10z"/>
     <g class="confetti">
-      ${group(165,61,2,`<path fill="#ffa5cb" d="${heart}"/>`)}
-      ${group(40,79,1.6,`<path fill="#ffc0eb" d="${heart}"/>`)}
-      ${group(79,40,1.25,`<path fill="#ff9bbb" d="${heart}"/>`)}
+      ${group(165,61,1.55,`<path fill="#ffda65" d="${star}"/>`)}
+      ${group(40,79,1.2,`<path fill="#fff2a3" d="${star}"/>`)}
+      ${group(79,40,1,`<path fill="#ffd053" d="${star}"/>`)}
     </g>
 ${dialogue}
   </g>
@@ -153,7 +155,7 @@ function card(mobile, still) {
   return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
  width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-labelledby="title story">
 <title id="title">Abhishai Vardhan, founder at Nexaflow Studios</title>
-<desc id="story">I’m building Saaya. On a rooftop by the sea, Saaya waves and waits for a “home safe” message. A path lights up, the last heart fills, and Saaya jumps for joy.</desc>
+<desc id="story">I’m building Saaya. On a rooftop by the sea, Saaya waves and waits for a “home safe” message. The path lights up, the fifth motivation star turns gold, and Saaya jumps for joy.</desc>
 <!-- ${fontLicense.replaceAll('--','—')} -->
 <style>
 @font-face { font-family:Jersey; src:url(data:font/woff2;base64,${font}) format('woff2'); }

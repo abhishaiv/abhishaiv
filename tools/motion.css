@@ -6,7 +6,7 @@
   .breath { animation:breath 3s infinite steps(3) }
   .nod { animation:nod var(--loop) infinite steps(3) }
   .up,.down,.intro,.check,.reply,.detail,.wave-mark,.hello,.watch,.safe,
-  .jump,.grin,.eyes,.look,.shadow,.confetti,.heart,.last,.step,.door,.greet {
+  .jump,.grin,.eyes,.look,.shadow,.confetti,.last,.step,.door,.greet {
     animation:var(--action) var(--loop) infinite both;
   }
   .up { --action:up }
@@ -27,7 +27,6 @@
   .jump { --action:jump }
   .shadow { --action:shadow }
   .confetti { --action:confetti }
-  .heart { --action:heart; animation-delay:var(--lag) }
   .last { --action:fill }
   .door { --action:lights }
 }
@@ -94,6 +93,5 @@
   84% {opacity:1;transform:translateY(-19px)}
   88% {transform:translateY(-26px)}
 }
-@keyframes heart { 0%,73%,78%,100% {transform:translateY(0)} 75% {transform:translateY(-4px)} }
-@keyframes fill { 0%,74%,97%,100% {fill:var(--faint)} 75%,95% {fill:var(--pink)} }
+@keyframes fill { 0%,74%,97%,100% {fill:var(--faint)} 75%,95% {fill:var(--gold)} }
 @keyframes lights { 0%,71%,97%,100% {fill:var(--trail)} 73%,95% {fill:#ffb443} }

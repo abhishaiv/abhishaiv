@@ -6,7 +6,7 @@
   --violet: #7440b8;
   --trail: #cfc0ec;
   --track: #9860ed;
-  --pink: #ed538b;
+  --gold: #ec9c07;
   --faint: #e5dbf4;
   --loop: 15s;
 }
@@ -19,7 +19,7 @@
     --violet: #c5a7ff;
     --trail: #574674;
     --track: #b988ff;
-    --pink: #ff80ac;
+    --gold: #ffcf51;
     --faint: #4f406d;
   }
 }
@@ -40,6 +40,6 @@ text { fill:var(--ink); font: 16px -apple-system,BlinkMacSystemFont,"Segoe UI",A
 .breath { transform-origin:23px 49px }
 .eyes { transform-origin:28px 13px }
 .shadow { transform-origin:23px 53px }
-.last { fill:var(--pink) }
+.last { fill:var(--gold) }
 .step { fill:var(--track) }
 .step:nth-child(n+8) { fill:var(--trail) }
