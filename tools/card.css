@@ -1,0 +1,45 @@
+:root {
+  --base: #faf8ff;
+  --line: #e1d9f6;
+  --ink: #251941;
+  --muted: #594c72;
+  --violet: #7440b8;
+  --trail: #cfc0ec;
+  --track: #9860ed;
+  --pink: #ed538b;
+  --faint: #e5dbf4;
+  --loop: 15s;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --base: #191529;
+    --line: #3e3459;
+    --ink: #faf5ff;
+    --muted: #c7bedf;
+    --violet: #c5a7ff;
+    --trail: #574674;
+    --track: #b988ff;
+    --pink: #ff80ac;
+    --faint: #4f406d;
+  }
+}
+text { fill:var(--ink); font: 16px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif }
+.pixel { font: 42px Jersey,monospace }
+.label { font: bold 12px ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace; letter-spacing:1.2px; fill:var(--violet) }
+.role { fill:var(--muted); font-size:16px }
+.value { font: 600 16px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif }
+.speech { font: 34px Jersey,monospace; fill:#271a44 }
+.emphasis { fill:#773cc4 }
+.incoming { font: 30px Jersey,monospace; fill:#fff }
+.down,.grin,.check,.reply,.watch,.safe,.wave-mark,.confetti { opacity:0 }
+.intro,.check { transform-origin:202px 109px }
+.reply { transform-origin:451px 145px }
+.spark { transform-box:fill-box; transform-origin:center }
+.wave { transform-origin:37px 28px }
+.tail { transform-origin:11px 24px }
+.breath { transform-origin:23px 49px }
+.eyes { transform-origin:28px 13px }
+.shadow { transform-origin:23px 53px }
+.last { fill:var(--pink) }
+.step { fill:var(--track) }
+.step:nth-child(n+8) { fill:var(--trail) }

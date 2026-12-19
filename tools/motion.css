@@ -1,0 +1,99 @@
+/* The unanimated composition is the complete greeting. */
+@media (prefers-reduced-motion: no-preference) {
+  .spark { animation:twinkle 3.6s var(--delay) infinite steps(3) }
+  .streak { animation:streak var(--loop) infinite linear }
+  .tail { animation:wind 2.4s infinite steps(4) }
+  .breath { animation:breath 3s infinite steps(3) }
+  .nod { animation:nod var(--loop) infinite steps(3) }
+  .up,.down,.intro,.check,.reply,.detail,.wave-mark,.hello,.watch,.safe,
+  .jump,.grin,.eyes,.look,.shadow,.confetti,.heart,.last,.step,.door,.greet {
+    animation:var(--action) var(--loop) infinite both;
+  }
+  .up { --action:up }
+  .down { --action:down }
+  .wave { animation:wave 1.2s infinite steps(5) }
+  .wave-mark { --action:marks }
+  .eyes { --action:blink }
+  .look { --action:look; animation-timing-function:steps(2) }
+  .grin { --action:grin }
+  .intro { --action:greeting }
+  .greet { --action:lift }
+  .detail { --action:detail }
+  .hello { --action:hello }
+  .check { --action:question }
+  .reply { --action:answer }
+  .watch { --action:watch }
+  .safe { --action:safe }
+  .jump { --action:jump }
+  .shadow { --action:shadow }
+  .confetti { --action:confetti }
+  .heart { --action:heart; animation-delay:var(--lag) }
+  .last { --action:fill }
+  .door { --action:lights }
+}
+
+@keyframes twinkle { 0%,100% { opacity:.45; transform:scale(.52) } 52% { opacity:1; transform:scale(1) } }
+@keyframes streak {
+  0%,34%,42%,100% { opacity:0 }
+  34% { transform:translate(5px,-14px) }
+  35% { opacity:1 }
+  42% { transform:translate(-116px,36px) }
+}
+@keyframes wind { 0%,100% {transform:rotate(-9deg)} 50% {transform:rotate(9deg)} }
+@keyframes breath { 0%,100% {transform:scaleY(.983)} 50% {transform:scaleY(1.013)} }
+@keyframes nod { 0%,7%,19%,70%,79%,100% {transform:translateY(0)} 10%,15%,73% { transform:translateY(1px) } }
+@keyframes wave { 0%,100% {transform:rotate(9deg)} 50% {transform:rotate(-9deg)} }
+@keyframes up { 0%,24.99%,97%,100% {opacity:1} 25%,96.99% {opacity:0} }
+@keyframes down { 0%,24.99%,97%,100% {opacity:0} 25%,96.99% {opacity:1} }
+@keyframes marks { 0%,3%,8%,11%,16%,19%,24%,100% {opacity:0} 5%,6%,13%,14%,21%,22% {opacity:1} }
+@keyframes blink {
+  0%,12%,14%,35%,37%,62%,64%,73.99%,94%,100% { transform:scaleY(1); opacity:1 }
+  13%,36%,63% { transform:scaleY(.14) }
+  74%,93.99% { opacity:0 }
+}
+@keyframes grin { 0%,73.99%,94%,100% {opacity:0} 74%,93.99% {opacity:1} }
+@keyframes look {
+  0%,32%,73%,100% {transform:translate(0,0)}
+  34%,46% {transform:translate(-1px,-1px)}
+  49%,70% {transform:translate(0,1px)}
+}
+@keyframes greeting {
+  0%,44%,100% {opacity:1; transform:scale(1)}
+  46%,97% {opacity:0; transform:scale(.88)}
+  99% {opacity:1; transform:scale(1.025)}
+}
+@keyframes lift { 0%,7%,47%,100% {transform:translateY(14px)} 9%,45% {transform:translateY(0)} }
+@keyframes detail {
+  0%,8%,47%,100% {opacity:0;transform:translateY(5px)}
+  10%,45% {opacity:1;transform:translateY(0)}
+}
+@keyframes question {
+  0%,46%,96%,100% {opacity:0;transform:scale(.84)}
+  48% {opacity:1;transform:scale(1.03)}
+  50%,94% {opacity:1;transform:scale(1)}
+}
+@keyframes answer {
+  0%,71%,96%,100% {opacity:0; transform:scale(.68)}
+  73% {opacity:1;transform:scale(1.08)}
+  75%,94% {opacity:1;transform:scale(1)}
+}
+@keyframes hello { 0%,44.99%,96%,100% {opacity:1} 45%,95.99% {opacity:0} }
+@keyframes watch { 0%,44.99%,73%,100% {opacity:0} 45%,72.99% {opacity:1} }
+@keyframes safe { 0%,72.99%,96%,100% {opacity:0} 73%,95.99% {opacity:1} }
+@keyframes jump {
+  0%,73%,80%,100% {transform:translateY(0)}
+  74% {transform:translateY(1px)}
+  76% {transform:translateY(-6px)}
+  78% {transform:translateY(0)}
+  79% {transform:translateY(-1px)}
+}
+@keyframes shadow { 0%,74%,78%,100% {transform:scaleX(1)} 76% {transform:scaleX(.62)} }
+@keyframes confetti {
+  0%,74%,88%,100% {opacity:0;transform:translateY(0)}
+  76% {opacity:1;transform:translateY(-6px)}
+  84% {opacity:1;transform:translateY(-19px)}
+  88% {transform:translateY(-26px)}
+}
+@keyframes heart { 0%,73%,78%,100% {transform:translateY(0)} 75% {transform:translateY(-4px)} }
+@keyframes fill { 0%,74%,97%,100% {fill:var(--faint)} 75%,95% {fill:var(--pink)} }
+@keyframes lights { 0%,71%,97%,100% {fill:var(--trail)} 73%,95% {fill:#ffb443} }
