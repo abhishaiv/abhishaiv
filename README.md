@@ -1,5 +1,5 @@
 <p>
-  <a href="https://saaya.web.app/">
+  <a href="http://saaya.si/">
     <picture>
       <source media="(prefers-reduced-motion: reduce) and (max-width: 1023px)" srcset="./assets/saaya-mobile-still.svg">
       <source media="(prefers-reduced-motion: reduce)" srcset="./assets/saaya-still.svg">
@@ -9,7 +9,7 @@
   </a>
 </p>
 
-At [Nexaflow Studios](https://nexaflowstudios.in/), I’m building [Saaya](https://saaya.web.app/), a women’s safety app inspired by “text me when you get home.”
+At [Nexaflow Studios](https://nexaflowstudios.in/), I’m building [Saaya](http://saaya.si/), a women’s safety app inspired by “text me when you get home.”
 
 **Side quests** &nbsp; [Padlo](https://padlo.in/) for interactive AI lessons and [F1 Pitwall](https://f1pitwall.fun/) for live race commentary.
 
