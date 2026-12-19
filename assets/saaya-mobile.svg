@@ -125,7 +125,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 }
 text { fill:var(--ink); font: 16px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif }
 .pixel { font: 42px Jersey,monospace }
-.label { font: bold 12px ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace; letter-spacing:1.2px; fill:var(--violet) }
+.label { font: bold 13px ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace; letter-spacing:1.2px; fill:var(--violet) }
 .role { fill:var(--muted); font-size:16px }
 .value { font: 600 16px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif }
 .speech { font: 34px Jersey,monospace; fill:#271a44 }
@@ -256,7 +256,7 @@ text { fill:var(--ink); font: 16px -apple-system,BlinkMacSystemFont,"Segoe UI",A
 @keyframes s10{0%,60%,98%,100%{fill:var(--trail)}61%,95%{fill:var(--track)}}
 @keyframes s11{0%,65.5%,98%,100%{fill:var(--trail)}66.5%,95%{fill:var(--track)}}
 @keyframes s12{0%,71%,98%,100%{fill:var(--trail)}72%,95%{fill:var(--track)}}
-.pixel{font-size:47px}.role{font-size:22px}.label{font-size:17px}.value{font-size:23px}
+.pixel{font-size:47px}.role{font-size:22px}.label{font-size:18px}.value{font-size:23px}
 </style>
 <rect x=".75" y=".75" rx="18" width="518.5" height="596.5" fill="var(--base)" stroke="var(--line)" stroke-width="1.5"/>
 <g transform="translate(15 15) scale(1)">
@@ -293,7 +293,7 @@ text { fill:var(--ink); font: 16px -apple-system,BlinkMacSystemFont,"Segoe UI",A
       <g transform="translate(40 79) scale(1.6)"><path fill="#ffc0eb" d="M1 1H4V2H5V1H8V2H9V5H8V6H7V7H6V8H5V9H4V8H3V7H2V6H1V5H0V2H1Z"/></g>
       <g transform="translate(79 40) scale(1.25)"><path fill="#ff9bbb" d="M1 1H4V2H5V1H8V2H9V5H8V6H7V7H6V8H5V9H4V8H3V7H2V6H1V5H0V2H1Z"/></g>
     </g>
-    
+
   <g class="intro">
     <g transform="translate(215 33)">
       <path fill="#24113e" opacity=".48" transform="translate(0 5)" d="M14 0H241V5H248V12H253V80H248V87H241V92H14V87H-13V82H-7V76H0V12H5V5H14Z"/>
@@ -320,8 +320,8 @@ text { fill:var(--ink); font: 16px -apple-system,BlinkMacSystemFont,"Segoe UI",A
   </g>
   <path fill="none" stroke="#271642" stroke-width="4" d="M10 0H480V5H485V10H490V244H485V249H480V254H10V249H5V244H0V10H5V5H10Z"/></g>
 <g transform="translate(0 276) scale(1)"><g transform="translate(30 0) scale(1)">
-    <g transform="translate(312 33) scale(2)"><path fill="var(--violet)" d="M2 0h5v1h-5zM10 0h5v1h-5zM1 1h15v1h-15zM1 2h3v1h-3zM5 2h7v1h-7zM13 2h3v1h-3zM0 3h3v1h-3zM6 3h4v1h-4zM11 3h6v1h-6zM0 4h4v1h-4zM5 4h12v1h-12zM0 5h17v1h-17zM0 6h4v1h-4zM13 6h4v1h-4zM0 7h3v1h-3zM14 7h3v1h-3z"/><path fill="var(--base)" d="M4 2h1v1h-1zM12 2h1v1h-1zM3 3h3v1h-3zM10 3h1v1h-1zM4 4h1v1h-1z"/></g>
-    <text x="358" y="48" class="label">PLAYER 01</text>
+    <g transform="translate(308 33) scale(2)"><path fill="var(--violet)" d="M2 0h5v1h-5zM10 0h5v1h-5zM1 1h15v1h-15zM1 2h3v1h-3zM5 2h7v1h-7zM13 2h3v1h-3zM0 3h3v1h-3zM6 3h4v1h-4zM11 3h6v1h-6zM0 4h4v1h-4zM5 4h12v1h-12zM0 5h17v1h-17zM0 6h4v1h-4zM13 6h4v1h-4zM0 7h3v1h-3zM14 7h3v1h-3z"/><path fill="var(--base)" d="M4 2h1v1h-1zM12 2h1v1h-1zM3 3h3v1h-3zM10 3h1v1h-1zM4 4h1v1h-1z"/></g>
+    <text x="352" y="48" class="label">PLAYER 01</text>
     <text y="58" class="pixel">Abhishai Vardhan</text>
     <text y="91" class="role">Founder at Nexaflow Studios</text>
     <path stroke="var(--line)" stroke-width="2" stroke-dasharray="4 5" d="M0 114h460"/>

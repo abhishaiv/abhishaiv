@@ -25,7 +25,7 @@
 }
 text { fill:var(--ink); font: 16px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif }
 .pixel { font: 42px Jersey,monospace }
-.label { font: bold 12px ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace; letter-spacing:1.2px; fill:var(--violet) }
+.label { font: bold 13px ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace; letter-spacing:1.2px; fill:var(--violet) }
 .role { fill:var(--muted); font-size:16px }
 .value { font: 600 16px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif }
 .speech { font: 34px Jersey,monospace; fill:#271a44 }

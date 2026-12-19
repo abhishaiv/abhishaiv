@@ -1,9 +1,9 @@
 <p>
   <a href="https://saaya.web.app/">
     <picture>
-      <source media="(prefers-reduced-motion: reduce) and (max-width: 767px)" srcset="./assets/saaya-mobile-still.svg">
+      <source media="(prefers-reduced-motion: reduce) and (max-width: 1023px)" srcset="./assets/saaya-mobile-still.svg">
       <source media="(prefers-reduced-motion: reduce)" srcset="./assets/saaya-still.svg">
-      <source media="(max-width: 767px)" srcset="./assets/saaya-mobile.svg">
+      <source media="(max-width: 1023px)" srcset="./assets/saaya-mobile.svg">
       <img src="./assets/saaya.svg" width="830" alt="Hi, I’m Abhishai Vardhan, founder of Nexaflow Studios. Saaya waves from a rooftop, waits for a “home safe” text, then jumps for joy.">
     </picture>
   </a>

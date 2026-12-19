@@ -86,8 +86,8 @@ function identity(mobile) {
     group(0,(mobile?155:129)+i*(mobile?40:31),1,
       `<text class="label" y="-1">${label}</text>` + group(mobile?191:106,0,1,content))).join('')
   return group(pad,0,1,`
-    ${group(mobile?312:0,mobile?33:2,mobile?2:1.5,gamepad)}
-    <text x="${mobile?358:36}" y="${mobile?48:13}" class="label">PLAYER 01</text>
+    ${group(mobile?308:0,mobile?33:2,mobile?2:1.5,gamepad)}
+    <text x="${mobile?352:36}" y="${mobile?48:13}" class="label">PLAYER 01</text>
     <text y="${mobile?58:56}" class="pixel">Abhishai Vardhan</text>
     <text y="${mobile?91:81}" class="role">Founder at Nexaflow Studios</text>
     <path stroke="var(--line)" stroke-width="2" stroke-dasharray="4 5" d="M0 ${mobile?114:100}h${width}"/>
@@ -144,7 +144,7 @@ const screen = `
       ${group(40,79,1.6,`<path fill="#ffc0eb" d="${heart}"/>`)}
       ${group(79,40,1.25,`<path fill="#ff9bbb" d="${heart}"/>`)}
     </g>
-    ${dialogue}
+${dialogue}
   </g>
   <path fill="none" stroke="#271642" stroke-width="4" d="${frame}"/>`
 
@@ -159,7 +159,7 @@ function card(mobile, still) {
 @font-face { font-family:Jersey; src:url(data:font/woff2;base64,${font}) format('woff2'); }
 ${base}
 ${still?'':motion+trailCSS}
-${mobile ? '.pixel{font-size:47px}.role{font-size:22px}.label{font-size:17px}.value{font-size:23px}' : ''}
+${mobile ? '.pixel{font-size:47px}.role{font-size:22px}.label{font-size:18px}.value{font-size:23px}' : ''}
 </style>
 <rect x=".75" y=".75" rx="18" width="${w-1.5}" height="${h-1.5}" fill="var(--base)" stroke="var(--line)" stroke-width="1.5"/>
 ${group(mobile?15:22,mobile?15:23,1,screen)}

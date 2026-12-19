@@ -125,7 +125,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 }
 text { fill:var(--ink); font: 16px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif }
 .pixel { font: 42px Jersey,monospace }
-.label { font: bold 12px ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace; letter-spacing:1.2px; fill:var(--violet) }
+.label { font: bold 13px ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace; letter-spacing:1.2px; fill:var(--violet) }
 .role { fill:var(--muted); font-size:16px }
 .value { font: 600 16px -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif }
 .speech { font: 34px Jersey,monospace; fill:#271a44 }
@@ -293,7 +293,7 @@ text { fill:var(--ink); font: 16px -apple-system,BlinkMacSystemFont,"Segoe UI",A
       <g transform="translate(40 79) scale(1.6)"><path fill="#ffc0eb" d="M1 1H4V2H5V1H8V2H9V5H8V6H7V7H6V8H5V9H4V8H3V7H2V6H1V5H0V2H1Z"/></g>
       <g transform="translate(79 40) scale(1.25)"><path fill="#ff9bbb" d="M1 1H4V2H5V1H8V2H9V5H8V6H7V7H6V8H5V9H4V8H3V7H2V6H1V5H0V2H1Z"/></g>
     </g>
-    
+
   <g class="intro">
     <g transform="translate(215 33)">
       <path fill="#24113e" opacity=".48" transform="translate(0 5)" d="M14 0H241V5H248V12H253V80H248V87H241V92H14V87H-13V82H-7V76H0V12H5V5H14Z"/>
